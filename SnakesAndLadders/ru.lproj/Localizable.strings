@@ -1,0 +1,40 @@
+/* 
+  Localizable.strings
+  SnakesAndLadders
+
+  Created by Армен Оганесян on 17.11.2025.
+  
+*/
+
+"menu_title" = "Змеи и Лестницы";
+"play_button" = "Играть";
+"settings_button" = "Настройки";
+"statistics_button" = "Статистика";
+"dice_button" = "Бросить кубик";
+"new_game" = "Новая игра";
+"back_to_menu" = "В меню";
+
+"settings_players" = "Игроки: %d";
+"stats_games_played" = "Сыграно игр: %d";
+"stats_red_wins" = "Побед красного: %d";
+"stats_blue_wins" = "Побед синего: %d";
+"stats_green_wins" = "Побед зелёного: %d";
+"stats_orange_wins" = "Побед оранжевого: %d";
+"stats_purple_wins" = "Побед фиолетового: %d";
+"stats_pink_wins" = "Побед розового: %d";
+
+"game_over" = "Игра уже завершена";
+
+"roll_message" = "Игрок %@ бросает кубик... Выпало: %d\n";
+"too_big_roll" = "Игрок %@ не может двигаться — слишком большой бросок!\n";
+"move_message" = "Игрок %@ перемещается на позицию %d\n";
+"ladder_message" = "Лестница! Игрок %@ поднимается на позицию %d\n";
+"snake_message" = "Змея! Игрок %@ скатывается на позицию %d\n";
+"winner_message" = "\nИгрок %@ победил!";
+
+"color_red" = "Красный";
+"color_blue" = "Синий";
+"color_green" = "Зеленый";
+"color_orange" = "Оранжевый";
+"color_purple" = "Фиолетовый";
+"color_pink" = "Розовый";

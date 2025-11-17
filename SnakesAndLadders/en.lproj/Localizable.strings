@@ -1,0 +1,40 @@
+/* 
+  Localizable.strings
+  SnakesAndLadders
+
+  Created by Армен Оганесян on 17.11.2025.
+  
+*/
+
+"menu_title" = "Snakes And Ladders";
+"play_button" = "Play";
+"settings_button" = "Settings";
+"statistics_button" = "Statistics";
+"dice_button" = "Roll The Dice";
+"new_game" = "New Game";
+"back_to_menu" = "Back To Menu";
+
+"settings_players" = "Players: %d";
+"stats_games_played" = "Games played: %d";
+"stats_red_wins" = "Player Red wins: %d";
+"stats_blue_wins" = "Player Blue wins: %d";
+"stats_green_wins" = "Player Green wins: %d";
+"stats_orange_wins" = "Player Orange wins: %d";
+"stats_purple_wins" = "Player Purple wins: %d";
+"stats_pink_wins" = "Player Pink wins: %d";
+
+"game_over" = "Game over";
+
+"roll_message" = "Player %@ rolls the dice... Got: %d\n";
+"too_big_roll" = "Player %@ cannot move – roll is too big!\n";
+"move_message" = "Player %@ moves to cell %d\n";
+"ladder_message" = "Ladder! Player %@ climbs to cell %d\n";
+"snake_message" = "Snake! Player %@ slides down to cell %d\n";
+"winner_message" = "\nPlayer %@ wins!";
+
+"color_red" = "Red";
+"color_blue" = "Blue";
+"color_green" = "Green";
+"color_orange" = "Orange";
+"color_purple" = "Purple";
+"color_pink" = "Pink";
